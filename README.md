@@ -31,9 +31,7 @@ Aplicación móvil desarrollada para agentes de migración en República Dominic
 
 - **Flutter** - Framework de desarrollo móvil
 - **SQLite** - Base de datos local para persistencia
-- **MapLibre** - Mapas interactivos (preparado para futuras versiones)
-- **Image Picker** - Captura de fotos
-- **Shared Preferences** - Almacenamiento de configuración
+- **MapBox** - Mapas interactivos
 
 ## Instalación
 
@@ -84,45 +82,3 @@ La aplicación requiere los siguientes permisos:
 1. Tocar en "Acerca de" en la barra de navegación
 2. Ver información del agente actual
 3. La información puede ser personalizada en futuras versiones
-
-## Estructura del Proyecto
-
-```
-lib/
-├── models/
-│   ├── persona.dart      # Modelo de datos para personas
-│   └── agente.dart       # Modelo de datos para agentes
-├── services/
-│   ├── database_service.dart   # Gestión de base de datos SQLite
-│   └── agente_service.dart   # Gestión de información del agente
-├── screens/
-│   ├── home_screen.dart        # Pantalla principal con navegación
-│   ├── registro_screen.dart    # Formulario de registro
-│   ├── listado_screen.dart     # Lista de personas registradas
-│   ├── detalle_persona_screen.dart  # Vista detallada de persona
-│   └── acerca_de_screen.dart   # Información del agente
-└── main.dart                   # Punto de entrada de la aplicación
-```
-
-## Seguridad y Privacidad
-
-- **Datos locales**: Toda la información se almacena únicamente en el dispositivo
-- **Encriptación**: Los datos se almacenan de forma segura en SQLite
-- **Borrado seguro**: La función "Borrar Todo" elimina permanentemente todos los registros
-- **Sin conexión**: La aplicación funciona sin necesidad de conexión a internet
-
-## Futuras Mejoras
-
-- Integración con MapLibre para visualización geográfica
-- Exportación de reportes
-- Sincronización segura con sistemas oficiales
-- Autenticación biométrica
-- Estadísticas y análisis de datos
-
-## Soporte
-
-Para soporte técnico o consultas sobre la aplicación, contactar al equipo de desarrollo.
-
-## Licencia
-
-Esta aplicación ha sido desarrollada exclusivamente para uso oficial del Servicio Migratorio de República Dominicana.
